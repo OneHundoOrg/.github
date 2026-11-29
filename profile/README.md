@@ -1,8 +1,8 @@
-# OneHundo
+# One Hundo
 
 **All your achievements, every platform, one profile.**
 
-OneHundo is an open, minimalist achievement-tracking ecosystem built for modern platforms, classic consoles, decompilations, static recompilations, and native ports—without merging editions or blurring where an unlock came from.
+One Hundo is an open, minimalist achievement-tracking ecosystem built for modern platforms, classic consoles, decompilations, static recompilations, and native ports—without merging editions or blurring where an unlock came from.
 
 ---
 
@@ -12,7 +12,6 @@ OneHundo is an open, minimalist achievement-tracking ecosystem built for modern 
 | :--- | :--- | :--- |
 | **[`onehundo-protocol`](https://github.com/OneHundoOrg/onehundo-protocol)** | Open ISO C99 integration SDK (`onehundo.h`), `.onehundo` pack schemas, and `onehundo-validate` CLI. | C99 · JSON Schema |
 | **[`onehundo-client`](https://github.com/OneHundoOrg/onehundo-client)** | Native desktop app (`eframe`/`egui`), system tray, instant game-launch alerts, and local `onehundod` tracking engine bundled as `OneHundo-x86_64.AppImage`. | Rust · SQLite |
-| **[`onehundo-platform`](https://github.com/OneHundoOrg/onehundo-platform)** | Web platform (`onehundo.org`), canonical game/edition catalog, cloud ecosystem sync, 12-locale UI, and desktop OAuth handoff. | TypeScript · Node · PostgreSQL |
 
 ---
 
