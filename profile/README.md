@@ -1,8 +1,8 @@
-# One Hundo
+# OneHundo
 
 **All your achievements, every platform, one profile.**
 
-One Hundo is an open, minimalist achievement-tracking ecosystem built for modern platforms, classic consoles, decompilations, static recompilations, and native ports—without merging editions or blurring where an unlock came from.
+OneHundo is an open, minimalist achievement-tracking ecosystem built for modern platforms, classic consoles, decompilations, static recompilations, and native ports—without merging editions or blurring where an unlock came from.
 
 ---
 
